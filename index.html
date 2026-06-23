@@ -1,0 +1,1347 @@
+{\rtf1\ansi\ansicpg1251\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Arial-BoldMT;\f1\froman\fcharset0 Times-Roman;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww25400\viewh16060\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE html>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 <html lang="uk">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 <head>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 <meta charset="UTF-8">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 <title>MVRK STORE</title>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 <style>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0*, *::before, *::after \{ box-sizing: border-box; margin: 0; padding: 0; \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0:root \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0--yellow: #FFE500;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0--black: #0A0A0A;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0--white: #FFFFFF;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0--gray: #F2F2F2;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0--mid: #888;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0--shadow: 4px 4px 0px var(--black);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0--shadow-lg: 6px 6px 0px var(--black);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0body \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-family: 'Inter', sans-serif;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0background: var(--white);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0color: var(--black);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0overflow-x: hidden;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0/* NAV */
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0nav \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0position: sticky; top: 0; z-index: 100;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0background: var(--black);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0display: flex; align-items: center; justify-content: space-between;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0padding: 0 32px; height: 60px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.nav-logo \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-family: 'Bebas Neue', sans-serif;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-size: 28px; color: var(--yellow); letter-spacing: 2px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.cart-btn \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0background: var(--yellow); border: 2px solid var(--yellow);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-family: 'Inter', sans-serif; font-weight: 700;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-size: 14px; padding: 8px 20px; cursor: pointer;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0display: flex; align-items: center; gap: 8px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0transition: transform .1s;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.cart-btn:hover \{ transform: translate(-2px, -2px); box-shadow: var(--shadow); \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.cart-count \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0background: var(--black); color: var(--yellow);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0border-radius: 50%; width: 20px; height: 20px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0display: flex; align-items: center; justify-content: center;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-size: 11px; font-weight: 900;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0/* HERO */
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.hero \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0background: var(--yellow);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0padding: 64px 32px 48px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0border-bottom: 3px solid var(--black);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0display: flex; align-items: flex-end; justify-content: space-between; gap: 24px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.hero h1 \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-family: 'Bebas Neue', sans-serif;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-size: clamp(72px, 12vw, 140px);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0line-height: .9; letter-spacing: -2px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.hero-sub \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-size: 16px; font-weight: 500; max-width: 260px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0text-align: right; padding-bottom: 8px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.hero-sub span \{ font-weight: 900; \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0/* CATALOG */
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.catalog-header \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0padding: 40px 32px 24px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0display: flex; align-items: baseline; gap: 16px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.catalog-header h2 \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-family: 'Bebas Neue', sans-serif;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-size: 40px; letter-spacing: 1px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.catalog-header span \{ color: var(--mid); font-size: 14px; \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.grid \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0display: grid;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0gap: 24px; padding: 0 32px 64px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.card \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0border: 2px solid var(--black);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0transition: transform .15s, box-shadow .15s;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.card:hover \{ transform: translate(-3px, -3px); box-shadow: var(--shadow-lg); \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.card-img \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0width: 100%; aspect-ratio: 1;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0display: flex; align-items: center; justify-content: center;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-size: 72px; border-bottom: 2px solid var(--black);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.card-body \{ padding: 16px; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.card-name \{ font-weight: 900; font-size: 16px; margin-bottom: 4px; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.card-desc \{ font-size: 13px; color: var(--mid); margin-bottom: 16px; \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.card-footer \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0display: flex; align-items: center; justify-content: space-between; gap: 8px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0flex-wrap: wrap; gap: 10px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.price \{ font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 1px; \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.size-select \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0border: 2px solid var(--black); padding: 6px 8px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-family: 'Inter', sans-serif; font-weight: 700; font-size: 13px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0background: var(--white); cursor: pointer; outline: none;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.add-btn \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0background: var(--black); color: var(--yellow);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0border: 2px solid var(--black); padding: 8px 16px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-family: 'Inter', sans-serif; font-weight: 700; font-size: 13px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0cursor: pointer; transition: background .15s, color .15s;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.add-btn:hover \{ background: var(--yellow); color: var(--black); \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0/* CART DRAWER */
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.overlay \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0position: fixed; inset: 0; background: rgba(0,0,0,.5);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0z-index: 200; opacity: 0; pointer-events: none; transition: opacity .25s;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.overlay.open \{ opacity: 1; pointer-events: all; \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.drawer \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0position: fixed; top: 0; right: 0; bottom: 0; width: 420px; max-width: 100vw;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0background: var(--white); border-left: 3px solid var(--black);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0z-index: 201; transform: translateX(100%); transition: transform .3s cubic-bezier(.4,0,.2,1);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0display: flex; flex-direction: column;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.drawer.open \{ transform: translateX(0); \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.drawer-head \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0background: var(--black); color: var(--yellow);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0padding: 20px 24px; display: flex; align-items: center; justify-content: space-between;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.drawer-head h3 \{ font-family: 'Bebas Neue', sans-serif; font-size: 24px; letter-spacing: 1px; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.close-btn \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0background: none; border: none; color: var(--yellow);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-size: 24px; cursor: pointer; line-height: 1;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.drawer-items \{ flex: 1; overflow-y: auto; padding: 16px 24px; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.empty-cart \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0text-align: center; padding: 48px 0; color: var(--mid);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-size: 14px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.empty-cart div \{ font-size: 48px; margin-bottom: 12px; \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.cart-item \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0display: flex; align-items: center; gap: 12px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0padding: 12px 0; border-bottom: 1px solid #eee;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.cart-item-emoji \{ font-size: 32px; width: 48px; text-align: center; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.cart-item-info \{ flex: 1; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.cart-item-name \{ font-weight: 700; font-size: 14px; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.cart-item-size \{ font-size: 12px; color: var(--mid); \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.cart-item-price \{ font-family: 'Bebas Neue', sans-serif; font-size: 20px; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.remove-btn \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0background: none; border: none; color: var(--mid);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-size: 18px; cursor: pointer; padding: 4px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.remove-btn:hover \{ color: var(--black); \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.drawer-footer \{ padding: 20px 24px; border-top: 2px solid var(--black); \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.total-row \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0display: flex; justify-content: space-between; align-items: baseline;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0margin-bottom: 16px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.total-label \{ font-weight: 700; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.total-price \{ font-family: 'Bebas Neue', sans-serif; font-size: 32px; \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.checkout-btn \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0width: 100%; background: var(--yellow); border: 2px solid var(--black);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0padding: 14px; font-family: 'Inter', sans-serif; font-weight: 900;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-size: 15px; cursor: pointer; transition: transform .1s, box-shadow .1s;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.checkout-btn:hover \{ transform: translate(-2px,-2px); box-shadow: var(--shadow); \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0/* ORDER MODAL */
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.modal-overlay \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0position: fixed; inset: 0; background: rgba(0,0,0,.6);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0z-index: 300; display: none; align-items: center; justify-content: center;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0padding: 16px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.modal-overlay.open \{ display: flex; \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.modal \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0background: var(--white); border: 3px solid var(--black);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0width: 100%; max-width: 480px; max-height: 90vh; overflow-y: auto;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0box-shadow: 8px 8px 0 var(--black);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.modal-head \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0background: var(--black); color: var(--yellow);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0padding: 20px 24px; display: flex; justify-content: space-between; align-items: center;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.modal-head h3 \{ font-family: 'Bebas Neue', sans-serif; font-size: 24px; letter-spacing: 1px; \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.modal-body \{ padding: 24px; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.order-summary \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0background: var(--gray); border: 2px solid var(--black);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0padding: 12px 16px; margin-bottom: 24px; font-size: 13px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.order-summary strong \{ display: block; margin-bottom: 6px; font-weight: 900; \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.field \{ margin-bottom: 16px; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.field label \{ display: block; font-weight: 700; font-size: 13px; margin-bottom: 6px; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.field input \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0width: 100%; border: 2px solid var(--black); padding: 10px 12px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-family: 'Inter', sans-serif; font-size: 14px; outline: none;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0transition: box-shadow .15s;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.field input:focus \{ box-shadow: var(--shadow); \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.field input.error \{ border-color: #e00; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.field .err-msg \{ color: #e00; font-size: 12px; margin-top: 4px; display: none; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.field input.error + .err-msg \{ display: block; \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.submit-btn \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0width: 100%; background: var(--yellow); border: 2px solid var(--black);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0padding: 14px; font-family: 'Inter', sans-serif; font-weight: 900;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0font-size: 15px; cursor: pointer; margin-top: 8px;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0transition: transform .1s, box-shadow .1s;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.submit-btn:hover:not(:disabled) \{ transform: translate(-2px,-2px); box-shadow: var(--shadow); \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.submit-btn:disabled \{ opacity: .5; cursor: not-allowed; \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0/* SUCCESS */
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.success-screen \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0display: none; flex-direction: column; align-items: center;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0padding: 48px 24px; text-align: center;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.success-screen.show \{ display: flex; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.success-screen .icon \{ font-size: 64px; margin-bottom: 16px; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.success-screen h3 \{ font-family: 'Bebas Neue', sans-serif; font-size: 32px; margin-bottom: 8px; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0.success-screen p \{ color: var(--mid); font-size: 14px; max-width: 300px; \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0@media (max-width: 600px) \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0.hero \{ flex-direction: column; align-items: flex-start; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0.hero-sub \{ text-align: left; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0nav \{ padding: 0 16px; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0.grid \{ padding: 0 16px 48px; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0.catalog-header \{ padding: 32px 16px 16px; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0.drawer \{ width: 100vw; \}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 </style>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 </head>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 <body>
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 <nav>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0<div class="nav-logo">MVRK STORE</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0<button class="cart-btn" onclick="toggleCart()">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\uc0\u55357 \u57042  \u1050 \u1086 \u1096 \u1080 \u1082  <span class="cart-count" id="cartCount">0</span>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0</button>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 </nav>
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 <section class="hero">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0<h1>DROP<br>001</h1>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0<p class="hero-sub">\uc0\u1054 \u1092 \u1110 \u1094 \u1110 \u1081 \u1085 \u1080 \u1081  \u1084 \u1077 \u1088 \u1095 .<br><span>\u1051 \u1110 \u1084 \u1110 \u1090 \u1086 \u1074 \u1072 \u1085 \u1072  \u1082 \u1086 \u1083 \u1077 \u1082 \u1094 \u1110 \u1103 .</span><br>\u1042 \u1110 \u1076 \u1087 \u1088 \u1072 \u1074 \u1082 \u1072  \u1087 \u1086  \u1074 \u1089 \u1110 \u1081  \u1059 \u1082 \u1088 \u1072 \u1111 \u1085 \u1110 .</p>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 </section>
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 <div class="catalog-header">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0<h2>\uc0\u1050 \u1040 \u1058 \u1040 \u1051 \u1054 \u1043 </h2>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0<span id="itemCount">6 \uc0\u1090 \u1086 \u1074 \u1072 \u1088 \u1110 \u1074 </span>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 </div>
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 <div class="grid" id="grid"></div>
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 <!-- Cart drawer -->
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 <div class="overlay" id="overlay" onclick="toggleCart()"></div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 <div class="drawer" id="drawer">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0<div class="drawer-head">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0<h3>\uc0\u1052 \u1030 \u1049  \u1050 \u1054 \u1064 \u1048 \u1050 </h3>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0<button class="close-btn" onclick="toggleCart()">\uc0\u10005 </button>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0<div class="drawer-items" id="drawerItems"></div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0<div class="drawer-footer">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0<div class="total-row">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<span class="total-label">\uc0\u1056 \u1072 \u1079 \u1086 \u1084 :</span>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<span class="total-price" id="totalPrice">0 \uc0\u8372 </span>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0<button class="checkout-btn" onclick="openOrder()">\uc0\u1054 \u1060 \u1054 \u1056 \u1052 \u1048 \u1058 \u1048  \u1047 \u1040 \u1052 \u1054 \u1042 \u1051 \u1045 \u1053 \u1053 \u1071  \u8594 </button>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 </div>
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 <!-- Order modal -->
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 <div class="modal-overlay" id="modalOverlay">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0<div class="modal">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0<div class="modal-head">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<h3>\uc0\u1054 \u1060 \u1054 \u1056 \u1052 \u1051 \u1045 \u1053 \u1053 \u1071 </h3>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<button class="close-btn" onclick="closeOrder()">\uc0\u10005 </button>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0<div class="modal-body" id="modalBody">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<div class="order-summary" id="orderSummary"></div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<div class="field">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<label>\uc0\u1030 \u1084 '\u1103  \u1090 \u1072  \u1087 \u1088 \u1110 \u1079 \u1074 \u1080 \u1097 \u1077 </label>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<input id="fName" placeholder="\uc0\u1030 \u1074 \u1072 \u1085  \u1050 \u1086 \u1074 \u1072 \u1083 \u1100 " />
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<div class="err-msg">\uc0\u1042 \u1074 \u1077 \u1076 \u1110 \u1090 \u1100  \u1110 \u1084 '\u1103 </div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<div class="field">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<label>\uc0\u1058 \u1077 \u1083 \u1077 \u1092 \u1086 \u1085 </label>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<input id="fPhone" placeholder="+380671234567" />
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<div class="err-msg">\uc0\u1042 \u1074 \u1077 \u1076 \u1110 \u1090 \u1100  \u1085 \u1086 \u1084 \u1077 \u1088  \u1090 \u1077 \u1083 \u1077 \u1092 \u1086 \u1085 \u1091 </div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<div class="field">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<label>Email</label>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<input id="fEmail" type="email" placeholder="ivan@gmail.com" />
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<div class="err-msg">\uc0\u1042 \u1074 \u1077 \u1076 \u1110 \u1090 \u1100  email</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<div class="field">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<label>\uc0\u1040 \u1076 \u1088 \u1077 \u1089 \u1072  \u1076 \u1086 \u1089 \u1090 \u1072 \u1074 \u1082 \u1080  (\u1053 \u1086 \u1074 \u1072  \u1055 \u1086 \u1096 \u1090 \u1072 )</label>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<input id="fAddress" placeholder="\uc0\u1050 \u1080 \u1111 \u1074 , \u1074 \u1110 \u1076 \u1076 \u1110 \u1083 \u1077 \u1085 \u1085 \u1103  \u8470 5" />
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<div class="err-msg">\uc0\u1042 \u1074 \u1077 \u1076 \u1110 \u1090 \u1100  \u1072 \u1076 \u1088 \u1077 \u1089 \u1091 </div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<button class="submit-btn" id="submitBtn" onclick="submitOrder()">\uc0\u1047 \u1040 \u1052 \u1054 \u1042 \u1048 \u1058 \u1048  \u8594 </button>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0<div class="success-screen" id="successScreen">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<div class="icon">\uc0\u55356 \u57225 </div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<h3>\uc0\u1047 \u1040 \u1052 \u1054 \u1042 \u1051 \u1045 \u1053 \u1053 \u1071  \u1055 \u1056 \u1048 \u1049 \u1053 \u1071 \u1058 \u1054 !</h3>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<p>\uc0\u1055 \u1110 \u1076 \u1090 \u1074 \u1077 \u1088 \u1076 \u1078 \u1077 \u1085 \u1085 \u1103  \u1087 \u1088 \u1080 \u1081 \u1076 \u1077  \u1085 \u1072  \u1074 \u1072 \u1096 \u1091  \u1087 \u1086 \u1096 \u1090 \u1091 . \u1042 \u1110 \u1076 \u1087 \u1088 \u1072 \u1074 \u1080 \u1084 \u1086  \u1087 \u1088 \u1086 \u1090 \u1103 \u1075 \u1086 \u1084  1\'962 \u1076 \u1085 \u1110 \u1074 .</p>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 </div>
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 <script>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 const WEBHOOK_URL = 'https://danit-n8n.duckdns.org/webhook-test/3441cf0c-f9e9-40f0-a6e3-1baf4e70f7a9';
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 const products = [
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\{ id:1, name:'\uc0\u1061 \u1091 \u1076 \u1110  MVRK', desc:'\u1054 \u1074 \u1077 \u1088 \u1089 \u1072 \u1081 \u1079 , 320\u1075 /\u1084 \'b2, \u1091 \u1085 \u1110 \u1089 \u1077 \u1082 \u1089 ', price:899, emoji:'\u55357 \u56405 ', bg:'#FFE500' \},
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\{ id:2, name:'\uc0\u1060 \u1091 \u1090 \u1073 \u1086 \u1083 \u1082 \u1072  DROP', desc:'100% \u1073 \u1072 \u1074 \u1086 \u1074 \u1085 \u1072 , \u1097 \u1110 \u1083 \u1100 \u1085 \u1072 ', price:449, emoji:'\u55357 \u56404 ', bg:'#F2F2F2' \},
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\{ id:3, name:'\uc0\u1050 \u1077 \u1087 \u1082 \u1072  MVRK', desc:'6-\u1087 \u1072 \u1085 \u1077 \u1083 \u1100 \u1085 \u1072 , \u1088 \u1077 \u1075 \u1091 \u1083 \u1100 \u1086 \u1074 \u1072 \u1085 \u1072 ', price:349, emoji:'\u55358 \u56802 ', bg:'#0A0A0A' \},
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\{ id:4, name:'\uc0\u1051 \u1086 \u1085 \u1075 \u1089 \u1083 \u1110 \u1074  BASE', desc:'\u1054 \u1074 \u1077 \u1088 \u1089 \u1072 \u1081 \u1079 , \u1088 \u1080 \u1073 \u1072 \u1085 \u1072  \u1084 \u1072 \u1085 \u1078 \u1077 \u1090 \u1072 ', price:549, emoji:'\u55358 \u56945 ', bg:'#E8E8E8' \},
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\{ id:5, name:'\uc0\u1064 \u1086 \u1087 \u1077 \u1088  CARRY', desc:'\u1065 \u1110 \u1083 \u1100 \u1085 \u1080 \u1081  \u1093 \u1086 \u1083 \u1089 \u1090 , \u1095 \u1086 \u1088 \u1085 \u1080 \u1081  \u1087 \u1088 \u1080 \u1085 \u1090 ', price:249, emoji:'\u55357 \u57037 \u65039 ', bg:'#FFE500' \},
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\{ id:6, name:'\uc0\u1064 \u1082 \u1072 \u1088 \u1087 \u1077 \u1090 \u1082 \u1080  SET', desc:'3 \u1087 \u1072 \u1088 \u1080 , \u1073 \u1072 \u1074 \u1086 \u1074 \u1085 \u1072 ', price:199, emoji:'\u55358 \u56806 ', bg:'#F2F2F2' \},
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 ];
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 const sizes = ['XS','S','M','L','XL'];
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 let cart = [];
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 function renderGrid() \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0const grid = document.getElementById('grid');
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0grid.innerHTML = products.map(p => `
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0<div class="card">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<div class="card-img" style="background:$\{p.bg\};color:$\{p.bg==='#0A0A0A'?'#fff':'#000'\}">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0$\{p.emoji\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<div class="card-body">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<div class="card-name">$\{p.name\}</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<div class="card-desc">$\{p.desc\}</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<div class="card-footer">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<span class="price">$\{p.price\} \uc0\u8372 </span>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<select class="size-select" id="size-$\{p.id\}">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0$\{sizes.map(s=>`<option>$\{s\}</option>`).join('')\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0</select>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<button class="add-btn" onclick="addToCart($\{p.id\})">+ \uc0\u1042  \u1050 \u1054 \u1064 \u1048 \u1050 </button>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0`).join('');
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 function addToCart(id) \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0const p = products.find(x => x.id === id);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0const size = document.getElementById(`size-$\{id\}`).value;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0const existing = cart.find(x => x.id === id && x.size === size);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0if (existing) existing.qty++;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0else cart.push(\{ ...p, size, qty: 1 \});
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0updateCart();
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0if (!document.getElementById('drawer').classList.contains('open')) toggleCart();
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 function removeFromCart(id, size) \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0cart = cart.filter(x => !(x.id === id && x.size === size));
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0updateCart();
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 function updateCart() \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0const count = cart.reduce((s,x) => s + x.qty, 0);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0const total = cart.reduce((s,x) => s + x.price * x.qty, 0);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0document.getElementById('cartCount').textContent = count;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0document.getElementById('totalPrice').textContent = total.toLocaleString('uk') + ' \uc0\u8372 ';
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0const items = document.getElementById('drawerItems');
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0if (!cart.length) \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0items.innerHTML = `<div class="empty-cart"><div>\uc0\u55357 \u57042 </div>\u1050 \u1086 \u1096 \u1080 \u1082  \u1087 \u1086 \u1088 \u1086 \u1078 \u1085 \u1110 \u1081 </div>`;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0return;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\}
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0items.innerHTML = cart.map(x => `
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0<div class="cart-item">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<div class="cart-item-emoji">$\{x.emoji\}</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<div class="cart-item-info">
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<div class="cart-item-name">$\{x.name\}</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a0<div class="cart-item-size">\uc0\u1056 \u1086 \u1079 \u1084 \u1110 \u1088 : $\{x.size\} \'b7 $\{x.qty\} \u1096 \u1090 .</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<div class="cart-item-price">$\{(x.price * x.qty).toLocaleString('uk')\} \uc0\u8372 </div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0<button class="remove-btn" onclick="removeFromCart($\{x.id\}, '$\{x.size\}')">\uc0\u10005 </button>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0</div>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0`).join('');
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 function toggleCart() \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0document.getElementById('drawer').classList.toggle('open');
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0document.getElementById('overlay').classList.toggle('open');
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 function openOrder() \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0if (!cart.length) return;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0const total = cart.reduce((s,x) => s + x.price * x.qty, 0);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0const lines = cart.map(x => `$\{x.name\} ($\{x.size\}) \'d7 $\{x.qty\}`).join(', ');
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0document.getElementById('orderSummary').innerHTML =
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0`<strong>\uc0\u1042 \u1072 \u1096 \u1077  \u1079 \u1072 \u1084 \u1086 \u1074 \u1083 \u1077 \u1085 \u1085 \u1103 :</strong>$\{lines\}<br><br>\u55357 \u56496  \u1044 \u1086  \u1089 \u1087 \u1083 \u1072 \u1090 \u1080 : <strong>$\{total.toLocaleString('uk')\} \u8372 </strong>`;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0document.getElementById('modalOverlay').classList.add('open');
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0document.getElementById('successScreen').classList.remove('show');
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0document.getElementById('modalBody').style.display = '';
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0toggleCart();
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 function closeOrder() \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0document.getElementById('modalOverlay').classList.remove('open');
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 function validate() \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0let ok = true;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0[['fName','name'],['fPhone','phone'],['fEmail','email'],['fAddress','address']].forEach(([id]) => \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0const el = document.getElementById(id);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0const empty = !el.value.trim();
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0el.classList.toggle('error', empty);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0if (empty) ok = false;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\});
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0return ok;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 async function submitOrder() \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0if (!validate()) return;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0const btn = document.getElementById('submitBtn');
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0btn.disabled = true;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0btn.textContent = '\uc0\u1053 \u1072 \u1076 \u1089 \u1080 \u1083 \u1072 \u1108 \u1084 \u1086 ...';
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0const total = cart.reduce((s,x) => s + x.price * x.qty, 0);
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0const items = cart.map(x => `$\{x.name\} ($\{x.size\}) x$\{x.qty\}`).join(', ');
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0const payload = \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0name:\'a0 \'a0 document.getElementById('fName').value.trim(),
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0phone: \'a0 document.getElementById('fPhone').value.trim(),
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0email: \'a0 document.getElementById('fEmail').value.trim(),
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0address: document.getElementById('fAddress').value.trim(),
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0items,
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0total: \'a0 String(total),
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0created_at: new Date().toISOString(),
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\};
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0try \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0await fetch(WEBHOOK_URL, \{
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0method: 'POST',
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0headers: \{ 'Content-Type': 'text/plain' \},
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0body: JSON.stringify(payload),
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0mode: 'no-cors',
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\});
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\} catch(e) \{ console.warn('webhook error', e); \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0cart = [];
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0updateCart();
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0document.getElementById('modalBody').style.display = 'none';
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0document.getElementById('successScreen').classList.add('show');
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0btn.disabled = false;
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0btn.textContent = '\uc0\u1047 \u1040 \u1052 \u1054 \u1042 \u1048 \u1058 \u1048  \u8594 ';
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \}
+\f1\b0\fs24 \
+\
+
+\f0\b\fs29\fsmilli14667 renderGrid();
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 updateCart();
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 </script>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 </body>
+\f1\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 </html>
+\f1\b0\fs24 \
+\
+}
