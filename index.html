@@ -329,7 +329,8 @@
 </div>
 
 <script>
-const WEBHOOK_URL = 'https://danit-n8n.duckdns.org/webhook-test/3441cf0c-f9e9-40f0-a6e3-1baf4e70f7a9';
+// ✅ CORRECT webhook URL
+const WEBHOOK_URL = 'https://danit-n8n.duckdns.org/webhook-test/df9c2979-05c8-44c9-92a3-34103d560bb7';
 
 const products = [
   { id:1, name:'Худі MVRK', desc:'Оверсайз, 320г/м², унісекс', price:899, emoji:'👕', bg:'#FFE500' },
@@ -427,7 +428,7 @@ function closeOrder() {
 
 function validate() {
   let ok = true;
-  [['fName','name'],['fPhone','phone'],['fEmail','email'],['fAddress','address']].forEach(([id]) => {
+  [['fName'],['fPhone'],['fEmail'],['fAddress']].forEach(([id]) => {
     const el = document.getElementById(id);
     const empty = !el.value.trim();
     el.classList.toggle('error', empty);
@@ -477,4 +478,3 @@ updateCart();
 </script>
 </body>
 </html>
-
